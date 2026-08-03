@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Riya ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<div class="hearts-bg">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>💗</span>
+<span>💞</span>
+<span>💘</span>
+</div>
+<canvas id="fireworks"></canvas>
+    <div id="sparkles"></div>
+<!-- ================= LOADER ================= -->
+
+<div id="loader">
+
+<div class="loader-box">
+
+<div class="heart-loader"></div>
+
+<h2>Preparing Your Surprise...</h2>
+
+<p>Made With ❤️ By Fattu</p>
+
+</div>
+
+</div>
+
+<!-- ============== PASSWORD ============== -->
+
+<section id="password-page">
+
+<div class="glass-card">
+
+<h1>🔐 Secret Birthday Surprise</h1>
+
+<p>Enter Password</p>
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+
+Unlock ❤️
+
+</button>
+
+<p id="error"></p>
+
+</div>
+
+</section>
+
+<section id="video-page" style="display:none;">
+<div class="video-card">
+<h2 style="text-align:center;color:gold;">❤️ A Special Video ❤️</h2>
+<video id="introVideo" controls playsinline>
+<source src="1000132082.mp4" type="video/mp4">
+</video>
+</div></section>
+
+<!-- ❤️ Love Letter -->
+
+<section id="love-page" style="display:none;">
+
+<div class="glass-card">
+
+<h1>💌 A Letter For You</h1>
+
+<p id="loveText">
+
+Dear Riya ❤️<br><br>
+
+Happy Birthday Meri Jaan...<br><br>
+
+Tum meri zindagi ki sabse pyari muskaan ho.<br>
+Har din tumhare saath aur bhi khoobsurat lagta hai.<br>
+Main dua karta hoon ki tum hamesha khush raho.<br><br>
+
+❤️ I Love You So Much ❤️<br><br>
+
+Forever Yours,<br>
+
+<b>Fattu ❤️</b>
+
+</p>
+
+<button id="cakeBtn">
+
+Next Surprise 🎂
+
+</button>
+
+</div>
+
+</section>
+<!-- ================= HOME ================= -->
+
+<section id="home">
+
+<div class="hero">
+
+<img src="photo.jpg" class="hero-photo">
+
+<h2>Happy Birthday</h2>
+
+<h1>Riya ❤️</h1>
+
+<p id="typing"></p>
+
+<button id="nextBtn">
+
+Open My Surprise 🎁
+
+</button>
+
+</div>
+
+
+
+</section>
+
+<!-- ❤️ Love Letter -->
+<section id="cake-page" style="display:none;"><div class="glass-card"><h1>🎂 Happy Birthday</h1><div id="cake">🎂</div><button onclick="cutCake()">Cut Cake</button><p id="cake-msg"></p></div></section>
+
+<!-- 🎂 Cake Page -->
+<section id="cake-page">
+...
+</section>
+<!-- Final Surprise -->
+
+<section id="final-page" style="display:none;">
+
+<div class="glass-card final-box">
+
+<h1>I Love You Riya ❤️</h1>
+
+<p>
+Tum meri life ka sabse special part ho ❤️<br><br>
+Hamesha aise hi smile karti rehna ✨<br><br>
+Forever Yours,<br>
+<b>Fattu ❤️</b>
+</p>
+
+<div class="hearts">
+❤️ 💖 ❤️ 💕 ❤️
+</div>
+<div id="giftBox" onclick="openGift()">
+🎁
+</div>
+
+<div id="giftMessage" style="display:none;">
+
+<h2>💖 Surprise 💖</h2>
+
+<p>
+Happy Birthday My Love ❤️<br><br>
+
+You are my happiness,<br>
+my smile,<br>
+my everything. ❤️<br><br>
+
+Forever Yours,<br>
+
+<b>Fattu ❤️</b>
+
+</p>
+
+    </div>
+</div>
+
+</section>
+<!-- Music -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+<div id="welcomePopup">
+  <div class="popup-box">
+    <h2>❤️ Welcome Riya ❤️</h2>
+    <p>Tap anywhere to start the surprise ✨</p>
+    <button onclick="closePopup()">Start Surprise 🎁</button>
+  </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
